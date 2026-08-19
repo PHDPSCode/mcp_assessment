@@ -1,0 +1,66 @@
+{
+  "sistemas": [
+    {
+      "id": "sistema_x",
+      "nome": "Sistema X",
+      "url": "https://www.sistemax.com.br",
+      "descricao": "Sistema com menu de opcoes na tela inicial (Teste 1, Teste 2, Teste 3).",
+      "snippetAcesso": "await page.goto('https://www.sistemax.com.br');\nawait expect(page.getByRole('heading', { name: 'Sistema X' })).toBeVisible();",
+      "opcoes": [
+        {
+          "id": "x_teste1",
+          "label": "Validar tela inicial e selecionar \"Teste 1\"",
+          "snippet": "await expect(page.getByRole('navigation')).toBeVisible();\nawait page.getByRole('menuitem', { name: 'Teste 1' }).click();\nawait expect(page).toHaveURL(/.*teste-1/);",
+          "opcoes": [
+            {
+              "id": "x_teste1_confirmar",
+              "label": "Confirmar cadastro em \"Teste 1\"",
+              "snippet": "await page.getByRole('button', { name: 'Confirmar' }).click();\nawait expect(page.getByText('Cadastro confirmado')).toBeVisible();",
+              "opcoes": []
+            }
+          ]
+        },
+        {
+          "id": "x_teste2",
+          "label": "Validar tela inicial e selecionar \"Teste 2\"",
+          "snippet": "await expect(page.getByRole('navigation')).toBeVisible();\nawait page.getByRole('menuitem', { name: 'Teste 2' }).click();\nawait expect(page).toHaveURL(/.*teste-2/);",
+          "opcoes": []
+        },
+        {
+          "id": "x_teste3",
+          "label": "Validar tela inicial e selecionar \"Teste 3\"",
+          "snippet": "await expect(page.getByRole('navigation')).toBeVisible();\nawait page.getByRole('menuitem', { name: 'Teste 3' }).click();\nawait expect(page).toHaveURL(/.*teste-3/);",
+          "opcoes": []
+        }
+      ]
+    },
+    {
+      "id": "sistema_y",
+      "nome": "Sistema Y",
+      "url": "https://www.sistemay.com.br",
+      "descricao": "Sistema que abre uma aba/modal de login na tela inicial.",
+      "snippetAcesso": "await page.goto('https://www.sistemay.com.br');\nawait expect(page.getByRole('dialog', { name: 'Login' })).toBeVisible();",
+      "opcoes": [
+        {
+          "id": "y_login_valido",
+          "label": "Realizar login com credenciais validas",
+          "snippet": "await page.getByLabel('Usuario').fill('usuario.teste');\nawait page.getByLabel('Senha').fill('senha-valida');\nawait page.getByRole('button', { name: 'Entrar' }).click();\nawait expect(page.getByText('Bem-vindo')).toBeVisible();",
+          "opcoes": [
+            {
+              "id": "y_dashboard",
+              "label": "Validar dashboard apos login",
+              "snippet": "await expect(page.getByRole('heading', { name: 'Dashboard' })).toBeVisible();",
+              "opcoes": []
+            }
+          ]
+        },
+        {
+          "id": "y_login_invalido",
+          "label": "Realizar login com credenciais invalidas",
+          "snippet": "await page.getByLabel('Usuario').fill('usuario.invalido');\nawait page.getByLabel('Senha').fill('senha-errada');\nawait page.getByRole('button', { name: 'Entrar' }).click();\nawait expect(page.getByText('Usuario ou senha invalidos')).toBeVisible();",
+          "opcoes": []
+        }
+      ]
+    }
+  ]
+}
