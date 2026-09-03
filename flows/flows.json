@@ -1,17 +1,97 @@
 {
   "sistemas": [
     {
-      "id": "sistema_x",
-      "nome": "Sistema X",
-      "url": "https://www.sistemax.com.br",
-      "descricao": "Sistema com menu de opcoes na tela inicial (Teste 1, Teste 2, Teste 3).",
-      "snippetAcesso": "await page.goto('https://www.sistemax.com.br');\nawait expect(page.getByRole('heading', { name: 'Sistema X' })).toBeVisible();",
+      "id": "cpfl",
+      "nome": "CPFL",
+      "url": "https://cpfl:iF4%5EIWz%40FI%241@test2.cpfl.com.br",
+      "descricao": "Sistema da CPFL que permite solicitar uma nova ligação de energia elétrica.",
+      "snippetAcesso": "  console.log('Limpando cache e storage da página...');\n  await context.clearCookies();\n   console.log('Pré-carregando cookies de consentimento...');\n  await context.addCookies([\n    {\n      name: 'CookieConsent',\n      value: 'true',\n      domain: 'test2.cpfl.com.br',\n      path: '/'\n    },\n    {\n      name: 'euconsent-v2',\n      value: 'CPrctDAPrctDAAFaEBBENCvCsAP_AAEPAACgAAAAAAEAAABA',\n      domain: 'test2.cpfl.com.br',\n      path: '/'\n    }\n  ]);\n\n  console.log('Acessando URL base da CPFL...');\n  await page.goto('https://cpfl:iF4%5EIWz%40FI%241@test2.cpfl.com.br', {\n    waitUntil: 'load',\n    timeout: 60000\n  });\n  \n  await page.waitForTimeout(2000);\n  console.log('✅ URL base carregada');\n\n  try {\n    const acceptCookiesBtn = page.getByRole('button', { name: /Aceitar todos os cookies|Accept All Cookies/i });\n    if (await acceptCookiesBtn.isVisible({ timeout: 3000 }).catch(() => false)) {\n      console.log('⚠️ Modal de cookies apareceu, aceitando...');\n      await acceptCookiesBtn.click();\n      await page.waitForTimeout(1500);\n      console.log('✅ Cookies aceitos');\n    } else {\n      console.log('⚠️ Modal de cookies não apareceu');\n    }\n  } catch (e) {\n    console.log('⚠️ Erro ao aceitar cookies iniciais:', e.message);\n  }\n\n  try {\n    const entendidoLink = page.locator('a:has-text(\"Entendi\")').first();\n    if (await entendidoLink.isVisible({ timeout: 3000 }).catch(() => false)) {\n      console.log('Modal de boas-vindas encontrado, fechando...');\n      await entendidoLink.click();\n      await page.waitForTimeout(1000);\n      console.log('✅ Modal fechado');\n    }\n  } catch (e) {\n    console.log('⚠️ Modal de boas-vindas não encontrado');\n  }",
       "opcoes": [
         {
-          "id": "x_teste1",
-          "label": "Validar tela inicial e selecionar \"Teste 1\"",
-          "snippet": "await expect(page.getByRole('navigation')).toBeVisible();\nawait page.getByRole('menuitem', { name: 'Teste 1' }).click();\nawait expect(page).toHaveURL(/.*teste-1/);",
+          "id": "acessar_ligacao_nova",
+          "label": "Navegar até a página de ligação nova",
+          "snippet": "  console.log('Navegando para \"Ligação Nova\"...');\n  \n  // Clica no botão \"Acesse\" usando a mesma estrutura de aceitar cookies\n  try {\n    const acesseBtn = page.locator('a.coh-link.link-title[href=\"/estou-de-mudanca\"]', {\n      hasText: /Ligação\\s*Nova/i\n    }).first();\n    if (await acesseBtn.isVisible({ timeout: 5000 }).catch(() => false)) {\n      console.log('✅ Botão \"Acesse\" encontrado, clicando...');\n      await page.evaluate(() => {\n        const alvo = Array.from(document.querySelectorAll('a.coh-link.link-title[href=\"/estou-de-mudanca\"]'))\n          .find((el) => /Ligação\\s*Nova/i.test(el.textContent ?? ''));\n\n        if (!alvo) {\n          throw new Error('Link \"Ligação Nova\" não encontrado para clique via JavaScript');\n        }\n\n        (alvo as HTMLElement).click();\n      });\n      await page.waitForTimeout(1500);\n      console.log('✅ Clicou em \"Acesse\"');\n    } else {\n      console.log('⚠️ Botão \"Acesse\" não está visível');\n    }\n  } catch (e) {\n    console.log('⚠️ Erro ao clicar em \"Acesse\":', e.message);\n  }\n  \n  await page.waitForURL(/estou-de-mudanca|agencia-virtual/, { timeout: 30000 }).catch(() => {\n    console.log('⚠️ Redirecionamento em progresso');\n  });\n  await page.waitForTimeout(2000);\n  console.log('✅ Navegou para página de Ligação Nova');\n\n  try {\n    const acceptCookiesBtn = page.getByRole('button', { name: /Aceitar todos os cookies|Accept All Cookies/i });\n    if (await acceptCookiesBtn.isVisible({ timeout: 3000 }).catch(() => false)) {\n      console.log('⚠️ Modal de cookies apareceu, aceitando...');\n      await acceptCookiesBtn.click();\n      await page.waitForTimeout(1500);\n      console.log('✅ Cookies aceitos');\n    } else {\n      console.log('⚠️ Modal de cookies não apareceu');\n    }\n  } catch (e) {\n    console.log('⚠️ Erro ao aceitar cookies iniciais:', e.message);\n  }",
           "opcoes": [
+            {
+              "id": "liga_energia",
+              "label": "Opção 'Ligar Energia', botão \"Pedir Ligação\"",
+              "snippet": "  console.log('Clicando em \"Pedir ligação\"...');\n  await page.waitForSelector('#pedir-ligacao', { timeout: 15000 });\n  await page.locator('#pedir-ligacao').scrollIntoViewIfNeeded();\n  await page.waitForTimeout(500);\n  \n  // Clica forçando (pode haver overlay)\n  await page.click('#pedir-ligacao', { force: true, timeout: 10000 });\n  await page.waitForTimeout(3000);\n  console.log('✅ Clicou em \"Pedir ligação\"');",
+              "opcoes": [
+                {
+                  "id": "continuar_sem_entrar",
+                  "label": "Continuar sem entrar",
+                  "snippet": "try {\n    const continueBtn = page.getByText('Continuar sem entrar', { exact: false });\n    if (await continueBtn.isVisible({ timeout: 5000 }).catch(() => false)) {\n      console.log('Modal \"Antes de começar\" encontrado, clicando em \"Continuar sem entrar\"...');\n      await continueBtn.click();\n      await page.waitForTimeout(2000);\n      console.log('✅ Modal \"Antes de começar\" fechado');\n    } else {\n      console.log('⚠️ Modal \"Continuar sem entrar\" não encontrado');\n    }\n  } catch (e) {\n    console.log('⚠️ Erro ao clicar em \"Continuar sem entrar\":', e.message);\n  }",
+                  "opcoes": [
+                    {
+                      "id": "sem_padrao_instalado",
+                      "label": "Seu padrão de entrada já está corretamente instalado, pronto para receber a ligação nova? \"**Não sei ou não instalei ainda**\"",
+                      "snippet": "  const perguntaPadrao = page.getByRole('heading', {\n    name: 'Seu padrão de entrada já está corretamente instalado, pronto para receber a ligação nova?',\n    exact: true\n  });\n  await expect(perguntaPadrao).toBeVisible();\n\n  await page.getByRole('radio', { name: 'Não sei ou não instalei ainda', exact: true }).check();\n\n  const tituloBloqueio = page.getByRole('heading', {\n    name: 'Não será possível prosseguir',\n    exact: true\n  });\n  const mensagemBloqueio = page.getByText(\n    'É preciso que o padrão esteja corretamente instalado para pedir uma ligação nova.',\n    { exact: true }\n  );\n\n  await expect(tituloBloqueio).toBeVisible();\n  await expect(mensagemBloqueio).toBeVisible();\n  console.log('Mensagem de bloqueio:', await mensagemBloqueio.textContent());",
+                      "opcoes": []
+                    },
+                    {
+                      "id": "com_padrao_instalado",
+                      "label": "Seu padrão de entrada já está corretamente instalado, pronto para receber a ligação nova? \"**Sim, está**\"",
+                      "snippet": "  try {\n    const acceptBtn = page.getByRole('button', { name: /Aceitar|Accept/i });\n    if (await acceptBtn.isVisible({ timeout: 3000 }).catch(() => false)) {\n      await acceptBtn.click();\n      await page.waitForTimeout(1500);\n    }\n  } catch (e) {}\n  \n  console.log('1️⃣ Selecionando \"Sim, está\" para padrão de entrada');\n  await page.getByRole('radio', { name: 'Sim, está', exact: true }).click();\n  await page.waitForTimeout(700);",
+                      "opcoes": [
+                        {
+                          "id": "preencher_cpf_correto",
+                          "label": "Preencher CPF correto",
+                          "snippet": "  console.log('Selecione a origem da pessoa para preencher o CPF correto.');",
+                          "opcoes": [
+                            {
+                              "id": "gerar_nova_pessoa",
+                              "label": "Gerar nova pessoa",
+                              "snippet": "  process.loadEnvFile?.('.env');\n  const tokenInvertexto = process.env.INVERTEXTO_TOKEN;\n  if (!tokenInvertexto) {\n    throw new Error('INVERTEXTO_TOKEN nao foi definido.');\n  }\n\n  const urlPessoa = new URL('https://api.invertexto.com/v1/faker');\n  urlPessoa.searchParams.set('token', tokenInvertexto);\n  urlPessoa.searchParams.set('fields', 'name,cpf');\n  urlPessoa.searchParams.set('locale', 'pt_BR');\n\n  const respostaPessoa = await fetch(urlPessoa);\n  if (!respostaPessoa.ok) {\n    throw new Error(`A API Invertexto retornou ${respostaPessoa.status}.`);\n  }\n\n  const dadosPessoa = await respostaPessoa.json();\n  if (typeof dadosPessoa.name !== 'string' || typeof dadosPessoa.cpf !== 'string') {\n    throw new Error('A API Invertexto retornou uma pessoa sem nome ou CPF.');\n  }\n\n  const pessoaGerada = { nome: dadosPessoa.name, cpf: dadosPessoa.cpf };\n  console.log(`Pessoa gerada: ${pessoaGerada.nome}`);\n  await page.getByText('CPF ou CNPJ*', { exact: true }).click();\n  const cpfField = page.locator('input.cpfl-webform-titular-validate-field.cpf-cnpj-mask.form-text:visible').first();\n  await expect(cpfField).toBeVisible();\n  await cpfField.fill(pessoaGerada.cpf);\n  await page.click('body');\n  console.log('CPF da pessoa gerada digitado com sucesso.');",
+                              "opcoes": [
+                                {
+                                  "id": "preencher_nome_pessoa_gerada",
+                                  "label": "Preencher Nome relacionado ao CPF",
+                                  "snippet": "  console.log(`Digitando Nome: ${pessoaGerada.nome}`);\n  await page.waitForTimeout(2000);\n  const nomeField = page.locator('#edit-cpfl-webform-titular-comp-nome-completo-razao-social');\n  await nomeField.evaluate((element) => (element as HTMLElement).click());\n  await expect(nomeField).toBeVisible();\n  await nomeField.fill(pessoaGerada.nome);\n  await page.click('body');\n  await page.waitForTimeout(5000);\n  console.log('Nome da pessoa gerada digitado com sucesso.');",
+                                  "opcoes": [
+                                    {
+                                      "id": "preencher_celular_correto",
+                                      "label": "Preencher número de celular correto",
+                                      "snippet": "  console.log('Digitando Celular: 11987654321');\n  const celularField = page.locator('input[name*=\"celular\"]').first();\n  await celularField.evaluate((element) => (element as HTMLElement).click());\n  await expect(celularField).toBeVisible();\n  for (let char of '11987654321') {\n    await celularField.type(char, { delay: 100 });\n  }\n  await page.waitForTimeout(1000);\n  console.log('✅ Celular digitado');",
+                                      "opcoes": [
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "utilizar_pessoa_base_pn",
+                              "label": "Utilizar pessoa da base (Com PN)",
+                              "snippet": "  const { readFileSync } = await import('node:fs');\n  const { resolve } = await import('node:path');\n  const pessoasBase = JSON.parse(readFileSync(resolve(process.cwd(), 'data', 'pessoas.json'), 'utf8'));\n  const indicePessoaBase = Number(process.env.PESSOA_JSON_INDICE ?? 0);\n\n  if (!Number.isInteger(indicePessoaBase) || indicePessoaBase < 0 || indicePessoaBase >= pessoasBase.length) {\n    throw new Error(`PESSOA_JSON_INDICE deve estar entre 0 e ${pessoasBase.length - 1}.`);\n  }\n\n  const pessoaBase = pessoasBase[indicePessoaBase];\n  if (typeof pessoaBase.nome !== 'string' || typeof pessoaBase.cpf !== 'string') {\n    throw new Error('A pessoa selecionada no JSON nao possui nome e CPF validos.');\n  }\n\n  console.log(`Pessoa da base selecionada: ${pessoaBase.nome}`);\n  await page.getByText('CPF ou CNPJ*', { exact: true }).click();\n  const cpfField = page.locator('input.cpfl-webform-titular-validate-field.cpf-cnpj-mask.form-text:visible').first();\n  await expect(cpfField).toBeVisible();\n  await cpfField.fill(pessoaBase.cpf);\n  await page.click('body');\n  console.log('CPF da pessoa da base digitado com sucesso.');",
+                              "opcoes": [
+                                {
+                                  "id": "preencher_nome_pessoa_base",
+                                  "label": "Preencher Nome relacionado ao CPF",
+                                  "snippet": "  console.log(`Digitando Nome: ${pessoaBase.nome}`);\n  await page.waitForTimeout(2000);\n  const nomeField = page.locator('#edit-cpfl-webform-titular-comp-nome-completo-razao-social');\n  await nomeField.evaluate((element) => (element as HTMLElement).click());\n  await expect(nomeField).toBeVisible();\n  await nomeField.fill(pessoaBase.nome);\n  await page.click('body');\n  await page.waitForTimeout(5000);\n  console.log('Nome da pessoa da base digitado com sucesso.');",
+                                  "opcoes": [
+                                    {
+                                      "id": "preencher_celular_correto",
+                                      "label": "Preencher número de celular correto",
+                                      "snippet": "  console.log('Digitando Celular: 11987654321');\n  const celularField = page.locator('input[name*=\"celular\"]').first();\n  await celularField.evaluate((element) => (element as HTMLElement).click());\n  await expect(celularField).toBeVisible();\n  for (let char of '11987654321') {\n    await celularField.type(char, { delay: 100 });\n  }\n  await page.waitForTimeout(1000);\n  console.log('✅ Celular digitado');",
+                                      "opcoes": [
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "preencher_nome_incorreto",
+                                  "label": "Preencher nome incorreto / pessoa não relacionada à PN",
+                                  "snippet": "  console.log('Digitando Nome: Teste Nome Errado');\n  await page.waitForTimeout(2000);\n  const nomeField = page.locator('#edit-cpfl-webform-titular-comp-nome-completo-razao-social');\n  await nomeField.evaluate((element) => (element as HTMLElement).click());\n  await expect(nomeField).toBeVisible();\n  await nomeField.fill('Teste Nome Errado');\n  await page.click('body');\n  await page.waitForTimeout(5000);\n  console.log('Nome incorreto digitado com sucesso.');",
+                                  "opcoes": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                  ]
+                }
+              ]
+            },
             {
               "id": "x_teste1_confirmar",
               "label": "Confirmar cadastro em \"Teste 1\"",
@@ -63,4 +143,6 @@
       ]
     }
   ]
+}
+]
 }

@@ -1,0 +1,637 @@
+- generic [active] [ref=f16e1]:
+  - text: ✕
+  - dialog:
+    - document [ref=f16e3]:
+      - generic [ref=f16e5]:
+        - paragraph [ref=f16e13]: NORMA ANEEL 1095/2024
+        - paragraph [ref=f16e21]: Seu código na conta de luz mudou 💡
+        - paragraph [ref=f16e24]: O antigo Código de Instalação agora é Número da UC, com 6 a 15 dígitos. A mudança aparecerá neste canal e também na sua conta de luz, e não afeta o fornecimento ou valor da conta.
+        - generic [ref=f16e31]:
+          - link "Saiba mais" [ref=f16e32] [cursor=pointer]:
+            - /url: /seunumerodauc
+          - link "Entendi" [ref=f16e33] [cursor=pointer]:
+            - /url: "#"
+      - button "Close" [ref=f16e35] [cursor=pointer]: ✕
+  - link [ref=f16e36] [cursor=pointer]:
+    - /url: "#main-content"
+    - text: Pular para o conteúdo principal
+  - generic [ref=f16e37]:
+    - text:   
+    - banner [ref=f16e38]:
+      - generic [ref=f16e39]:
+        - text:   
+        - article [ref=f16e42]:
+          - link [ref=f16e43] [cursor=pointer]:
+            - /url: /
+        - generic [ref=f16e48]:
+          - textbox [ref=f16e50]:
+            - /placeholder: Digite o que você está procurando...
+          - generic [ref=f16e51] [cursor=pointer]: Buscar
+          - generic [ref=f16e52]:
+            - text: 
+            - button [ref=f16e53] [cursor=pointer]: Buscar
+        - generic [ref=f16e54]:
+          - button [ref=f16e56] [cursor=pointer]: 
+          - button [ref=f16e58] [cursor=pointer]: A-
+          - button [ref=f16e60] [cursor=pointer]: A
+          - button [ref=f16e62] [cursor=pointer]: A+
+        - generic [ref=f16e66] [cursor=pointer]:
+          - generic [ref=f16e67]: 
+          - link [ref=f16e72]:
+            - /url: /login
+            - text: Entre com seu login ou faça seu cadastro
+        - text: 
+      - generic [ref=f16e73]:
+        - text: 
+        - navigation [ref=f16e76]:
+          - heading [level=2] [ref=f16e77]: Menu principal Home
+          - list [ref=f16e78]:
+            - listitem [ref=f16e79]:
+              - link [ref=f16e80] [cursor=pointer]:
+                - /url: https://www.grupocpfl.com.br/
+                - text: Grupo CPFL
+            - listitem [ref=f16e81]:
+              - link [ref=f16e82] [cursor=pointer]:
+                - /url: /integrador/servicos/selecao-perfil-empresa
+                - text: CPFL Empresas
+            - listitem [ref=f16e83]:
+              - link [ref=f16e84] [cursor=pointer]:
+                - /url: /credenciado
+                - text: Parceiros
+            - listitem [ref=f16e85]:
+              - link [ref=f16e86] [cursor=pointer]:
+                - /url: /informacoes-uteis
+                - text: Informações Úteis
+            - listitem [ref=f16e87]:
+              - link [ref=f16e88] [cursor=pointer]:
+                - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                - text: Serviços Online
+            - listitem [ref=f16e89]:
+              - link [ref=f16e90] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/localizacao
+                - text: Fale Conosco
+            - listitem [ref=f16e91]:
+              - link [ref=f16e92] [cursor=pointer]:
+                - /url: /localizacao
+                - text: Alterar Cidade
+    - article [ref=f16e100]:
+      - generic [ref=f16e105]:
+        - generic [ref=f16e107]:
+          - region [ref=f16e109]:
+            - generic [ref=f16e113]:
+              - group [ref=f16e114]:
+                - list [ref=f16e115]:
+                  - listitem [ref=f16e116]:
+                    - link [ref=f16e117] [cursor=pointer]:
+                      - /url: /segunda-via-de-conta
+                      - heading [level=4] [ref=f16e118]: Débitos e Segunda Via
+                    - link [ref=f16e119] [cursor=pointer]:
+                      - /url: /segunda-via-de-conta
+                      - text: Acesse 
+                    - link [ref=f16e121] [cursor=pointer]:
+                      - /url: /segunda-via-de-conta
+              - group [ref=f16e123]:
+                - list [ref=f16e124]:
+                  - listitem [ref=f16e125]:
+                    - link [ref=f16e126] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/integrador/servicos/troca-nome-fatura@inicial
+                      - heading [level=4] [ref=f16e127]: Trocar Nome da Conta
+                    - link [ref=f16e128] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/integrador/servicos/troca-nome-fatura@inicial
+                      - text: Acesse 
+                    - link [ref=f16e130] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/integrador/servicos/troca-nome-fatura@inicial
+              - group [ref=f16e132]:
+                - list [ref=f16e133]:
+                  - listitem [ref=f16e134]:
+                    - link [ref=f16e135] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/religar
+                      - heading [level=4] [ref=f16e136]: Religar Energia
+                    - link [ref=f16e137] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/religar
+                      - text: Acesse 
+                    - link [ref=f16e139] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/religar
+              - group [ref=f16e141]:
+                - list [ref=f16e142]:
+                  - listitem [ref=f16e143]:
+                    - link [ref=f16e144] [cursor=pointer]:
+                      - /url: /estou-de-mudanca
+                      - heading [level=4] [ref=f16e145]: Ligação Nova
+                    - link [ref=f16e146] [cursor=pointer]:
+                      - /url: /estou-de-mudanca
+                      - text: Acesse 
+                    - link [ref=f16e148] [cursor=pointer]:
+                      - /url: /estou-de-mudanca
+              - group [ref=f16e150]:
+                - list [ref=f16e151]:
+                  - listitem [ref=f16e152]:
+                    - link [ref=f16e153] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                      - heading [level=4] [ref=f16e154]: Mais Serviços
+                    - link [ref=f16e155] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                      - text: Acesse 
+                    - link [ref=f16e157] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/home
+              - text: 
+              - group [ref=f16e159]:
+                - list [ref=f16e160]:
+                  - listitem [ref=f16e161]:
+                    - link [ref=f16e162] [cursor=pointer]:
+                      - /url: /segunda-via-de-conta
+                      - heading [level=4] [ref=f16e163]: Débitos e Segunda Via
+                    - link [ref=f16e164] [cursor=pointer]:
+                      - /url: /segunda-via-de-conta
+                      - text: Acesse 
+                    - link [ref=f16e166] [cursor=pointer]:
+                      - /url: /segunda-via-de-conta
+              - group [ref=f16e168]:
+                - list [ref=f16e169]:
+                  - listitem [ref=f16e170]:
+                    - link [ref=f16e171] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/integrador/servicos/troca-nome-fatura@inicial
+                      - heading [level=4] [ref=f16e172]: Trocar Nome da Conta
+                    - link [ref=f16e173] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/integrador/servicos/troca-nome-fatura@inicial
+                      - text: Acesse 
+                    - link [ref=f16e175] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/integrador/servicos/troca-nome-fatura@inicial
+              - group [ref=f16e177]:
+                - list [ref=f16e178]:
+                  - listitem [ref=f16e179]:
+                    - link [ref=f16e180] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/religar
+                      - heading [level=4] [ref=f16e181]: Religar Energia
+                    - link [ref=f16e182] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/religar
+                      - text: Acesse 
+                    - link [ref=f16e184] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/religar
+              - group [ref=f16e186]:
+                - list [ref=f16e187]:
+                  - listitem [ref=f16e188]:
+                    - link [ref=f16e189] [cursor=pointer]:
+                      - /url: /estou-de-mudanca
+                      - heading [level=4] [ref=f16e190]: Ligação Nova
+                    - link [ref=f16e191] [cursor=pointer]:
+                      - /url: /estou-de-mudanca
+                      - text: Acesse 
+                    - link [ref=f16e193] [cursor=pointer]:
+                      - /url: /estou-de-mudanca
+              - group [ref=f16e195]:
+                - list [ref=f16e196]:
+                  - listitem [ref=f16e197]:
+                    - link [ref=f16e198] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                      - heading [level=4] [ref=f16e199]: Mais Serviços
+                    - link [ref=f16e200] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                      - text: Acesse 
+                    - link [ref=f16e202] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/home
+              - text: 
+              - group [ref=f16e204]:
+                - list [ref=f16e205]:
+                  - listitem [ref=f16e206]:
+                    - link [ref=f16e207] [cursor=pointer]:
+                      - /url: /segunda-via-de-conta
+                      - heading [level=4] [ref=f16e208]: Débitos e Segunda Via
+                    - link [ref=f16e209] [cursor=pointer]:
+                      - /url: /segunda-via-de-conta
+                      - text: Acesse 
+                    - link [ref=f16e211] [cursor=pointer]:
+                      - /url: /segunda-via-de-conta
+              - group [ref=f16e213]:
+                - list [ref=f16e214]:
+                  - listitem [ref=f16e215]:
+                    - link [ref=f16e216] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/integrador/servicos/troca-nome-fatura@inicial
+                      - heading [level=4] [ref=f16e217]: Trocar Nome da Conta
+                    - link [ref=f16e218] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/integrador/servicos/troca-nome-fatura@inicial
+                      - text: Acesse 
+                    - link [ref=f16e220] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/integrador/servicos/troca-nome-fatura@inicial
+              - group [ref=f16e222]:
+                - list [ref=f16e223]:
+                  - listitem [ref=f16e224]:
+                    - link [ref=f16e225] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/religar
+                      - heading [level=4] [ref=f16e226]: Religar Energia
+                    - link [ref=f16e227] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/religar
+                      - text: Acesse 
+                    - link [ref=f16e229] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/religar
+              - group [ref=f16e231]:
+                - list [ref=f16e232]:
+                  - listitem [ref=f16e233]:
+                    - link [ref=f16e234] [cursor=pointer]:
+                      - /url: /estou-de-mudanca
+                      - heading [level=4] [ref=f16e235]: Ligação Nova
+                    - link [ref=f16e236] [cursor=pointer]:
+                      - /url: /estou-de-mudanca
+                      - text: Acesse 
+                    - link [ref=f16e238] [cursor=pointer]:
+                      - /url: /estou-de-mudanca
+              - group [ref=f16e240]:
+                - list [ref=f16e241]:
+                  - listitem [ref=f16e242]:
+                    - link [ref=f16e243] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                      - heading [level=4] [ref=f16e244]: Mais Serviços
+                    - link [ref=f16e245] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                      - text: Acesse 
+                    - link [ref=f16e247] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/home
+          - generic [ref=f16e249]:
+            - generic [ref=f16e253]:
+              - group [ref=f16e254]:
+                - generic [ref=f16e258]:
+                  - paragraph [ref=f16e259]: Atualização dos sistemas
+                  - heading [level=2] [ref=f16e260]: Estamos atualizando nossos sistemas.
+                  - link [ref=f16e261] [cursor=pointer]:
+                    - /url: /novosistema
+                    - text: Acesse 
+              - group [ref=f16e262]:
+                - generic [ref=f16e266]:
+                  - paragraph [ref=f16e267]: Mudança na UC
+                  - heading [level=2] [ref=f16e268]: Mudança na sua Unidade Consumidora.
+                  - link [ref=f16e269] [cursor=pointer]:
+                    - /url: https://www.cpfl.com.br/seunumerodauc
+                    - text: Acesse 
+              - group [ref=f16e270]:
+                - generic [ref=f16e274]:
+                  - paragraph [ref=f16e275]: Pagamento
+                  - heading [level=2] [ref=f16e276]: Mais opções para facilitar o seu pagamento.
+                  - link [ref=f16e277] [cursor=pointer]:
+                    - /url: https://www.cpfl.com.br/canais-de-pagamento
+                    - text: Acesse 
+              - group [ref=f16e278]:
+                - generic [ref=f16e282]:
+                  - paragraph [ref=f16e283]: Falta de Energia
+                  - heading [level=2] [ref=f16e284]: Em caso de temporal, conte com a CPFL
+                  - link [ref=f16e285] [cursor=pointer]:
+                    - /url: https://test2.cpfl.com.br/integrador/servicos/falta-energia@usuario-deslogado@busca-endereco
+                    - text: Acesse 
+              - group [ref=f16e286]:
+                - generic [ref=f16e290]:
+                  - paragraph [ref=f16e291]: Desligamento Programado
+                  - heading [level=2] [ref=f16e292]: Consulte se há interrupção de energia prevista para a sua região
+                  - link [ref=f16e293] [cursor=pointer]:
+                    - /url: https://www.cpfl.com.br/desligamento-programado
+                    - text: Acesse 
+            - generic [ref=f16e295]:
+              - generic [ref=f16e296] [cursor=pointer]:
+                - paragraph [ref=f16e297]: Atualização dos sistemas
+                - paragraph [ref=f16e298]: Confira as orientações para o seu perfil durante o período de atualização.
+              - generic [ref=f16e299] [cursor=pointer]:
+                - paragraph [ref=f16e300]: Mudança na UC
+                - paragraph [ref=f16e301]: Saiba mais quais são as mudanças da sua unidade consumidora.
+              - generic [ref=f16e302] [cursor=pointer]:
+                - paragraph [ref=f16e303]: Pagamento
+                - paragraph [ref=f16e304]: Use seu cartão de crédito para pagar a conta de luz.
+              - generic [ref=f16e305] [cursor=pointer]:
+                - paragraph [ref=f16e306]: Falta de Energia
+                - paragraph [ref=f16e307]: Saiba como agir e informar falta de energia em situações de temporal.
+              - generic [ref=f16e308] [cursor=pointer]:
+                - paragraph [ref=f16e309]: Desligamento Programado
+                - paragraph [ref=f16e310]: Consulte se há interrupção de energia prevista para a sua região
+        - paragraph [ref=f16e313]: Bandeira Vigente
+        - generic [ref=f16e319]:
+          - heading [level=6] [ref=f16e320]: Canais de atendimento
+          - generic [ref=f16e322]:
+            - generic [ref=f16e325]:
+              - link [ref=f16e327] [cursor=pointer]:
+                - /url: /ajuda
+                - text: "Acesse: Tire suas dúvidas!"
+              - generic:
+                - link:
+                  - /url: /ajuda
+                  - heading [level=3]: Ajuda Online
+                - link:
+                  - /url: /ajuda
+                  - generic:
+                    - paragraph: Tire suas dúvidas!
+            - generic [ref=f16e330]:
+              - link [ref=f16e332] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/localizacao
+                - text: "Acesse: Acesse nossos canais de atendimentos!"
+              - generic:
+                - link:
+                  - /url: https://www.cpfl.com.br/localizacao
+                  - heading [level=3]: Atendimento
+                - link:
+                  - /url: https://www.cpfl.com.br/localizacao
+                  - generic:
+                    - paragraph: Acesse nossos canais de atendimentos!
+            - generic [ref=f16e335]:
+              - link [ref=f16e337] [cursor=pointer]:
+                - /url: /denuncia-de-furto-de-energia
+                - text: "Acesse: Garantimos sigilo total!"
+              - generic:
+                - link:
+                  - /url: /denuncia-de-furto-de-energia
+                  - heading [level=3]: Denúncia de Fraude
+                - link:
+                  - /url: /denuncia-de-furto-de-energia
+                  - generic:
+                    - paragraph: Garantimos sigilo total!
+            - generic [ref=f16e340]:
+              - link [ref=f16e342] [cursor=pointer]:
+                - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                - text: "Acesse: Acesse todos nossos serviços!"
+              - generic:
+                - link:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                  - heading [level=3]: Serviços Online
+                - link:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                  - generic:
+                    - paragraph: Acesse todos nossos serviços!
+        - generic [ref=f16e347]:
+          - generic [ref=f16e348]:
+            - generic [ref=f16e352]:
+              - generic [ref=f16e355]:
+                - paragraph [ref=f16e356]: Geração de Energia
+                - heading [level=3] [ref=f16e357]: Conheça a Central de Geração CPFL
+                - paragraph [ref=f16e359]: Agora ficou mais simples encontrar o que você precisa, seja você um projetista, cliente ou produtor de energia.
+                - link [ref=f16e360] [cursor=pointer]:
+                  - /url: https://www.cpfl.com.br/geracao
+                  - text: Acesse aqui 
+              - generic [ref=f16e365]:
+                - link [ref=f16e367] [cursor=pointer]:
+                  - /url: /estou-de-mudanca
+                - generic [ref=f16e369]:
+                  - paragraph [ref=f16e370]: Popular
+                  - link [ref=f16e371] [cursor=pointer]:
+                    - /url: /estou-de-mudanca
+                    - heading [level=3] [ref=f16e372]: Está de mudanças?
+                  - link [ref=f16e373] [cursor=pointer]:
+                    - /url: /estou-de-mudanca
+                    - paragraph [ref=f16e375]: Veja aqui como realizar sua mudança de forma tranquila
+                  - link [ref=f16e376] [cursor=pointer]:
+                    - /url: /estou-de-mudanca
+                    - text: Confira aqui 
+            - generic [ref=f16e385]:
+              - generic [ref=f16e388]:
+                - link [ref=f16e390] [cursor=pointer]:
+                  - /url: https://www.cpfl.com.br/voz-do-cliente
+                - generic [ref=f16e392]:
+                  - paragraph [ref=f16e393]: Pesquisas e Prêmios
+                  - link [ref=f16e394] [cursor=pointer]:
+                    - /url: https://www.cpfl.com.br/voz-do-cliente
+                    - heading [level=3] [ref=f16e395]: Voz do Cliente
+                  - link [ref=f16e396] [cursor=pointer]:
+                    - /url: https://www.cpfl.com.br/voz-do-cliente
+                    - paragraph [ref=f16e398]: Veja como a sua opinião ajuda a melhorar nossos serviços todos os dias.
+                  - link [ref=f16e399] [cursor=pointer]:
+                    - /url: https://www.cpfl.com.br/voz-do-cliente
+                    - text: Acesse aqui 
+              - generic [ref=f16e404]:
+                - generic [ref=f16e405]:
+                  - generic [ref=f16e408]:
+                    - heading [level=5] [ref=f16e409]: Poda de Árvore
+                    - paragraph [ref=f16e410]: Recebeu uma notificação de poda ou remoção de árvore?
+                    - link [ref=f16e411] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/ajuda/poda-de-arvore
+                      - text: Vamos explicar tudo para você!
+                  - generic [ref=f16e414]:
+                    - heading [level=5] [ref=f16e415]: Doações
+                    - paragraph [ref=f16e416]: Veja aqui instituições para doar através da sua conta de luz!
+                    - link [ref=f16e417] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/doacoes
+                      - text: Faça a sua doação!
+                - generic [ref=f16e418]:
+                  - generic [ref=f16e421]:
+                    - heading [level=5] [ref=f16e422]: Desligamento Programado
+                    - paragraph [ref=f16e423]: Para que possamos garantir um fornecimento de energia elétrica de qualidade, efetuamos obras de melhoria na rede.
+                    - link [ref=f16e424] [cursor=pointer]:
+                      - /url: https://www.cpfl.com.br/desligamento-programado
+                      - text: Consulte aqui!
+                  - generic [ref=f16e427]:
+                    - heading [level=5] [ref=f16e428]: Ficou sem energia?
+                    - paragraph [ref=f16e429]: Nos avise por aqui!
+                    - link [ref=f16e430] [cursor=pointer]:
+                      - /url: https://test2.cpfl.com.br/integrador/servicos/falta-energia@usuario-deslogado@busca-endereco
+                      - text: Informar falta de energia
+          - generic [ref=f16e432]:
+            - heading [level=2] [ref=f16e433]: MAIS SERVIÇO
+            - generic [ref=f16e434]:
+              - generic [ref=f16e435]:
+                - heading [level=4] [ref=f16e436]: Conta Digital
+                - paragraph [ref=f16e437]: Cadastre a sua conta para envio por e-mail, consulte o endereço atual de entrega, e também pode alterar o endereço para entrega de suas faturas.
+                - link [ref=f16e438] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/recebimento-fatura
+                  - text: Acesse 
+              - generic [ref=f16e439]:
+                - heading [level=4] [ref=f16e440]: Histórico de Consumo
+                - paragraph [ref=f16e441]: Acompanhe o consumo (em kWh) e o faturamento (R$) da sua residência. Os gráficos apresentam informações dos últimos 12 meses.
+                - link [ref=f16e442] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/historico-consumo
+                  - text: Acesse 
+              - generic [ref=f16e443]:
+                - heading [level=4] [ref=f16e444]: Novidade! Seu Número da UC.
+                - paragraph [ref=f16e445]: Seu Código da Instalação vai mudar em junho e vai passar a se chamar Número da UC. Entenda os detalhes.
+                - link [ref=f16e446] [cursor=pointer]:
+                  - /url: https://www.cpfl.com.br/seunumerodauc
+                  - text: Acesse 
+            - heading [level=2] [ref=f16e447]:
+              - link [ref=f16e448] [cursor=pointer]:
+                - /url: https://test2.cpfl.com.br/integrador/servicos/login
+                - text: Acesse todos os serviços
+        - generic [ref=f16e457]:
+          - generic [ref=f16e460]:
+            - link [ref=f16e462] [cursor=pointer]:
+              - /url: https://www.cpfl.com.br/medidordeenergia
+            - generic [ref=f16e464]:
+              - link [ref=f16e465] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/medidordeenergia
+                - paragraph [ref=f16e466]: Meu medidor
+              - link [ref=f16e467] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/medidordeenergia
+                - heading [level=3] [ref=f16e468]: Medidor de Energia
+              - link [ref=f16e469] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/medidordeenergia
+                - paragraph [ref=f16e471]: Abra as portas para a modernização! Saiba mais!
+          - generic [ref=f16e474]:
+            - link [ref=f16e476] [cursor=pointer]:
+              - /url: https://www.cpfl.com.br/projetos-particulares
+            - generic [ref=f16e478]:
+              - paragraph [ref=f16e479]: Projetos
+              - link [ref=f16e480] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/projetos-particulares
+                - heading [level=3] [ref=f16e481]: Projetos Particulares
+              - link [ref=f16e482] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/projetos-particulares
+                - text: Acesse 
+          - generic [ref=f16e485]:
+            - link [ref=f16e487] [cursor=pointer]:
+              - /url: /orientacoes-tecnicas
+            - generic [ref=f16e489]:
+              - link [ref=f16e490] [cursor=pointer]:
+                - /url: /orientacoes-tecnicas
+                - paragraph [ref=f16e491]: Regulamento
+              - link [ref=f16e492] [cursor=pointer]:
+                - /url: /orientacoes-tecnicas
+                - heading [level=3] [ref=f16e493]: Orientações técnicas
+              - link [ref=f16e494] [cursor=pointer]:
+                - /url: /orientacoes-tecnicas
+                - paragraph [ref=f16e496]: Conheça as orientações, normas e regulamentações da CPFL
+          - generic [ref=f16e499]:
+            - link [ref=f16e501] [cursor=pointer]:
+              - /url: https://www.cpfl.com.br/poder-publico
+            - generic [ref=f16e503]:
+              - paragraph [ref=f16e504]: CPFL
+              - link [ref=f16e505] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/poder-publico
+                - heading [level=3] [ref=f16e506]: Poder Público
+              - link [ref=f16e507] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/poder-publico
+                - text: Acesse aqui 
+    - contentinfo [ref=f16e508]:
+      - generic [ref=f16e511]:
+        - article [ref=f16e514]:
+          - link [ref=f16e515] [cursor=pointer]:
+            - /url: /
+        - generic [ref=f16e517]:
+          - heading [level=3] [ref=f16e518]: Grupo CPFL
+          - navigation [ref=f16e521]:
+            - heading [level=2] [ref=f16e522]: Rodape Institucional
+            - list [ref=f16e523]:
+              - listitem [ref=f16e524]:
+                - link [ref=f16e525] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/fornecedores
+                  - text: Fornecedores
+              - listitem [ref=f16e526]:
+                - link [ref=f16e527] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/trabalhe-conosco
+                  - text: Nossa Gente
+              - listitem [ref=f16e528]:
+                - link [ref=f16e529] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/quem-somos
+                  - text: Quem Somos
+              - listitem [ref=f16e530]:
+                - link [ref=f16e531] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/sustentabilidade/relatorio-anual
+                  - text: Relatório Anual
+              - listitem [ref=f16e532]:
+                - link [ref=f16e533] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/state-grid
+                  - text: State Grid
+              - listitem [ref=f16e534]:
+                - link [ref=f16e535] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/codigo-de-conduta-etica
+                  - text: Ética CPFL
+              - listitem [ref=f16e536]:
+                - link [ref=f16e537] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/imprensa
+                  - text: Imprensa
+              - listitem [ref=f16e538]:
+                - link [ref=f16e539] [cursor=pointer]:
+                  - /url: /empresas/institucional/emissao-documento
+                  - text: Documentos para Download
+        - generic [ref=f16e540]:
+          - heading [level=3] [ref=f16e541]: Serviços
+          - navigation [ref=f16e544]:
+            - heading [level=2] [ref=f16e545]: Rodape Serviços - Distribuidoras
+            - list [ref=f16e546]:
+              - listitem [ref=f16e547]:
+                - link [ref=f16e548] [cursor=pointer]:
+                  - /url: https://www.cpfl.com.br/segunda-via-de-conta
+                  - text: Débitos e segunda via
+              - listitem [ref=f16e549]:
+                - link [ref=f16e550] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/falta-energia@usuario-deslogado@busca-endereco
+                  - text: Falta de Energia
+              - listitem [ref=f16e551]:
+                - link [ref=f16e552] [cursor=pointer]:
+                  - /url: /integrador/servicos/religar-energia
+                  - text: Religação
+              - listitem [ref=f16e553]:
+                - link [ref=f16e554] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/ligacao-nova
+                  - text: Ligação Nova
+              - listitem [ref=f16e555]:
+                - link [ref=f16e556] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/meus-dados
+                  - text: Atualizar Cadastro
+              - listitem [ref=f16e557]:
+                - link [ref=f16e558] [cursor=pointer]:
+                  - /url: /integrador/servicos/trocar-o-nome-na-conta
+                  - text: Trocar o Nome da Conta
+              - listitem [ref=f16e559]:
+                - link [ref=f16e560] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/home
+                  - text: Ver todos os serviços
+        - generic [ref=f16e561]:
+          - heading [level=3] [ref=f16e562]: Parceiros
+          - list [ref=f16e564]:
+            - listitem [ref=f16e565]:
+              - link [ref=f16e566] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/empresas
+                - text: Grandes Empresas
+            - listitem [ref=f16e567]:
+              - link [ref=f16e568] [cursor=pointer]:
+                - /url: https://test2.cpfl.com.br/integrador/servicos/credenciados
+                - text: Credenciados
+            - listitem [ref=f16e569]:
+              - link [ref=f16e570] [cursor=pointer]:
+                - /url: /projetos-particulares
+                - text: Projetos Particulares
+        - generic [ref=f16e571]:
+          - heading [level=3] [ref=f16e572]: Fale conosco
+          - list [ref=f16e574]:
+            - listitem [ref=f16e575]:
+              - link [ref=f16e576] [cursor=pointer]:
+                - /url: /informacoes-uteis
+                - text: Informações Úteis
+            - listitem [ref=f16e577]:
+              - link [ref=f16e578] [cursor=pointer]:
+                - /url: /ajuda
+                - text: Central de Ajuda
+            - listitem [ref=f16e579]:
+              - link [ref=f16e580] [cursor=pointer]:
+                - /url: /agencia/ouvidoria
+                - text: Ouvidoria
+        - generic [ref=f16e581]:
+          - heading [level=3] [ref=f16e582]: Mídias Sociais
+          - list [ref=f16e584]:
+            - listitem [ref=f16e585]:
+              - link [ref=f16e586] [cursor=pointer]:
+                - /url: https://www.facebook.com/CPFLEnergia/
+                - text:  Facebook
+            - listitem [ref=f16e587]:
+              - link [ref=f16e588] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/cpfl
+                - text:  Linkedin
+            - listitem [ref=f16e589]:
+              - link [ref=f16e590] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCmZkeEtvbgw8a34ig7kRndw
+                - text:  YouTube
+        - list [ref=f16e593]:
+          - listitem [ref=f16e594]:
+            - link [ref=f16e595] [cursor=pointer]:
+              - /url: https://www.grupocpfl.com.br/institucional/aviso-de-privacidade
+              - text: Aviso de Privacidade
+          - listitem [ref=f16e596]:
+            - link [ref=f16e597] [cursor=pointer]:
+              - /url: https://www.grupocpfl.com.br/termo-de-uso
+              - text: Termos de Uso
+  - generic [ref=f16e599] [cursor=pointer]
+  - button [ref=f16e602] [cursor=pointer]
+  - generic:
+    - dialog "Privacidade" [ref=f16e609]:
+      - generic [ref=f16e611]:
+        - generic [ref=f16e614]:
+          - text: Este site coleta cookies para melhorar a navegação, medir o desempenho do site e para lhe proporcionar publicidade personalizada. Você pode obter mais informações sobres os cookies coletados acessando nosso
+          - link "Aviso de Privacidade" [ref=f16e615] [cursor=pointer]:
+            - /url: https://www.grupocpfl.com.br/institucional/aviso-de-privacidade
+          - text: (Item 10). Informamos que determinados cookies que armazenam dados pessoais precisam de seu consentimento, e como sua privacidade é importante para nós disponibilizamos as informações que entendemos relevante a fim de que possa decidir pela coleta ou não destes.
+        - generic [ref=f16e617]:
+          - button "Quero personalizar ou retirar meu consentimento, Abre a caixa de diálogo do centro de preferências" [ref=f16e618] [cursor=pointer]: Quero personalizar ou retirar meu consentimento
+          - button "Rejeitar todos" [ref=f16e619] [cursor=pointer]
+          - button "Aceitar todos os cookies" [ref=f16e620] [cursor=pointer]
+    - text: Quero personalizar ou retirar meu consentimento

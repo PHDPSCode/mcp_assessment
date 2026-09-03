@@ -4,6 +4,7 @@ import { defineConfig, devices } from '@playwright/test';
 // guiado (ver flows/flows.json) sao salvos em tests/ e executados por aqui.
 export default defineConfig({
   testDir: './tests',
+  timeout: 120_000,
   fullyParallel: true,
   retries: 0,
   reporter: [['list'], ['html', { open: 'never' }]],

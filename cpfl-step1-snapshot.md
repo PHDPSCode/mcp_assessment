@@ -1,0 +1,254 @@
+- generic [ref=f8e1]:
+  - link "Pular para o conteúdo principal" [ref=f8e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f8e3]:
+    - text:   
+    - banner [ref=f8e4]:
+      - generic [ref=f8e5]:
+        - text:   
+        - article [ref=f8e8]:
+          - link [ref=f8e9] [cursor=pointer]:
+            - /url: /
+            - img "CPFL Energia" [ref=f8e10]
+        - generic [ref=f8e14]:
+          - textbox "Digite o que você está procurando..." [ref=f8e16]
+          - generic [ref=f8e17] [cursor=pointer]: Buscar
+          - generic [ref=f8e18]:
+            - text: 
+            - button "Buscar" [ref=f8e19] [cursor=pointer]
+        - generic [ref=f8e20]:
+          - button "" [ref=f8e22] [cursor=pointer]
+          - button "A-" [ref=f8e24] [cursor=pointer]
+          - button "A" [ref=f8e26] [cursor=pointer]
+          - button "A+" [ref=f8e28] [cursor=pointer]
+        - generic [ref=f8e32] [cursor=pointer]:
+          - generic [ref=f8e33]: 
+          - link "Entre com seu login ou faça seu cadastro" [ref=f8e38]:
+            - /url: /login
+        - text: 
+      - generic [ref=f8e39]:
+        - text: 
+        - navigation [ref=f8e42]:
+          - heading "Menu principal Home" [level=2] [ref=f8e43]
+          - list [ref=f8e44]:
+            - listitem [ref=f8e45]:
+              - link "Grupo CPFL" [ref=f8e46] [cursor=pointer]:
+                - /url: https://www.grupocpfl.com.br/
+            - listitem [ref=f8e47]:
+              - link "CPFL Empresas" [ref=f8e48] [cursor=pointer]:
+                - /url: /integrador/servicos/selecao-perfil-empresa
+            - listitem [ref=f8e49]:
+              - link "Parceiros" [ref=f8e50] [cursor=pointer]:
+                - /url: /credenciado
+            - listitem [ref=f8e51]:
+              - link "Informações Úteis" [ref=f8e52] [cursor=pointer]:
+                - /url: /informacoes-uteis
+            - listitem [ref=f8e53]:
+              - link "Serviços Online" [ref=f8e54] [cursor=pointer]:
+                - /url: https://test2.cpfl.com.br/integrador/servicos/home
+            - listitem [ref=f8e55]:
+              - link "Fale Conosco" [ref=f8e56] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/localizacao
+            - listitem [ref=f8e57]:
+              - link "Alterar Cidade" [ref=f8e58] [cursor=pointer]:
+                - /url: /localizacao
+    - generic [ref=f8e70]:
+      - generic [ref=f8e71]:
+        - generic [ref=f8e72]:
+          - article [ref=f8e73]:
+            - generic [ref=f8e74]: Home
+          - article [ref=f8e76]:
+            - generic [ref=f8e77]: /
+          - article [ref=f8e79]:
+            - generic [ref=f8e80]: Ligação Nova
+          - article [ref=f8e82]:
+            - generic [ref=f8e83]: /
+          - article [ref=f8e85]:
+            - generic [ref=f8e86]: Solicitar
+        - generic [ref=f8e89]:
+          - generic [ref=f8e90]: "Protocolo de atendimento:"
+          - generic [ref=f8e91]: "2149041005"
+      - generic [ref=f8e93]:
+        - generic [ref=f8e95]:
+          - generic [ref=f8e97]:
+            - img "energia" [ref=f8e98]
+            - generic [ref=f8e99]: Ligação Nova
+          - generic [ref=f8e100]:
+            - list [ref=f8e101]:
+              - listitem "Imóvel e titular" [ref=f8e102]:
+                - text: Imóvel e titular
+                - generic: Atual
+              - listitem "Atividades e Combo" [ref=f8e104]
+              - listitem "Preferências" [ref=f8e106]
+              - listitem "Envio de Documentos" [ref=f8e108]
+              - listitem "Revisão do pedido" [ref=f8e110]
+            - generic [ref=f8e113]:
+              - generic [ref=f8e114]:
+                - progressbar [ref=f8e115]: 0%
+                - generic [ref=f8e116]: 0%
+              - generic [ref=f8e117]: Seu progresso
+        - generic [ref=f8e118]:
+          - generic [ref=f8e120]:
+            - generic [ref=f8e121]: Imóvel e titular
+            - generic [ref=f8e122]: Passo 1 de 5
+          - generic [ref=f8e123]:
+            - generic [ref=f8e124]:
+              - generic [ref=f8e125]:
+                - heading "Seu padrão de entrada já está corretamente instalado, pronto para receber a ligação nova?" [level=5] [ref=f8e126]
+                - generic [ref=f8e127]:
+                  - generic [ref=f8e128] [cursor=pointer]: Saiba mais sobre o padrão
+                  - group [ref=f8e130]:
+                    - generic [ref=f8e132]:
+                      - generic [ref=f8e134]:
+                        - radio "Sim, está" [ref=f8e135] [cursor=pointer]
+                        - generic [ref=f8e136]: Sim, está
+                      - generic [ref=f8e138]:
+                        - radio "Não sei ou não instalei ainda" [ref=f8e139] [cursor=pointer]
+                        - generic [ref=f8e140]: Não sei ou não instalei ainda
+              - generic [ref=f8e141]:
+                - heading "Dados do titular" [level=5] [ref=f8e142]
+                - group "cpfl_webform_titular_comp" [ref=f8e144]:
+                  - generic [ref=f8e147]:
+                    - generic [ref=f8e151]:
+                      - generic [ref=f8e152] [cursor=pointer]: CPF ou CNPJ*
+                      - textbox "CPF ou CNPJ*"
+                    - text:    
+              - generic [ref=f8e154]:
+                - heading "Endereço da ligação nova" [level=5] [ref=f8e155]
+                - generic [ref=f8e156]:
+                  - group "cpfl_webform_address_comp" [ref=f8e157]:
+                    - generic [ref=f8e160]:
+                      - generic [ref=f8e161]:
+                        - generic [ref=f8e164]
+                        - generic [ref=f8e168]
+                      - text:   
+                  - text:  
+              - text:   
+            - generic [ref=f8e171]:
+              - generic [ref=f8e172] [cursor=pointer]:
+                - button "Voltar" [ref=f8e173]
+                - generic [ref=f8e174]: Voltar
+              - generic [ref=f8e177] [cursor=pointer]:
+                - button "Salvar e avançar" [disabled] [ref=f8e178]
+                - generic [ref=f8e179]: Salvar e avançar
+    - contentinfo [ref=f8e182]:
+      - generic [ref=f8e185]:
+        - article [ref=f8e188]:
+          - link [ref=f8e189] [cursor=pointer]:
+            - /url: /
+            - img "Logo CPFL Empresas" [ref=f8e190]
+        - generic [ref=f8e191]:
+          - heading "Grupo CPFL" [level=3] [ref=f8e192]
+          - navigation [ref=f8e195]:
+            - heading "Rodape Institucional" [level=2] [ref=f8e196]
+            - list [ref=f8e197]:
+              - listitem [ref=f8e198]:
+                - link "Fornecedores" [ref=f8e199] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/fornecedores
+              - listitem [ref=f8e200]:
+                - link "Nossa Gente" [ref=f8e201] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/trabalhe-conosco
+              - listitem [ref=f8e202]:
+                - link "Quem Somos" [ref=f8e203] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/quem-somos
+              - listitem [ref=f8e204]:
+                - link "Relatório Anual" [ref=f8e205] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/sustentabilidade/relatorio-anual
+              - listitem [ref=f8e206]:
+                - link "State Grid" [ref=f8e207] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/state-grid
+              - listitem [ref=f8e208]:
+                - link "Ética CPFL" [ref=f8e209] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/codigo-de-conduta-etica
+              - listitem [ref=f8e210]:
+                - link "Imprensa" [ref=f8e211] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/imprensa
+              - listitem [ref=f8e212]:
+                - link "Documentos para Download" [ref=f8e213] [cursor=pointer]:
+                  - /url: /empresas/institucional/emissao-documento
+        - generic [ref=f8e214]:
+          - heading "Serviços" [level=3] [ref=f8e215]
+          - navigation [ref=f8e218]:
+            - heading "Rodape Serviços - Distribuidoras" [level=2] [ref=f8e219]
+            - list [ref=f8e220]:
+              - listitem [ref=f8e221]:
+                - link "Débitos e segunda via" [ref=f8e222] [cursor=pointer]:
+                  - /url: https://www.cpfl.com.br/segunda-via-de-conta
+              - listitem [ref=f8e223]:
+                - link "Falta de Energia" [ref=f8e224] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/falta-energia@usuario-deslogado@busca-endereco
+              - listitem [ref=f8e225]:
+                - link "Religação" [ref=f8e226] [cursor=pointer]:
+                  - /url: /integrador/servicos/religar-energia
+              - listitem [ref=f8e227]:
+                - link "Ligação Nova" [ref=f8e228] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/ligacao-nova
+              - listitem [ref=f8e229]:
+                - link "Atualizar Cadastro" [ref=f8e230] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/meus-dados
+              - listitem [ref=f8e231]:
+                - link "Trocar o Nome da Conta" [ref=f8e232] [cursor=pointer]:
+                  - /url: /integrador/servicos/trocar-o-nome-na-conta
+              - listitem [ref=f8e233]:
+                - link "Ver todos os serviços" [ref=f8e234] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/home
+        - generic [ref=f8e235]:
+          - heading "Parceiros" [level=3] [ref=f8e236]
+          - list [ref=f8e238]:
+            - listitem [ref=f8e239]:
+              - link "Grandes Empresas" [ref=f8e240] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/empresas
+            - listitem [ref=f8e241]:
+              - link "Credenciados" [ref=f8e242] [cursor=pointer]:
+                - /url: https://test2.cpfl.com.br/integrador/servicos/credenciados
+            - listitem [ref=f8e243]:
+              - link "Projetos Particulares" [ref=f8e244] [cursor=pointer]:
+                - /url: /projetos-particulares
+        - generic [ref=f8e245]:
+          - heading "Fale conosco" [level=3] [ref=f8e246]
+          - list [ref=f8e248]:
+            - listitem [ref=f8e249]:
+              - link "Informações Úteis" [ref=f8e250] [cursor=pointer]:
+                - /url: /informacoes-uteis
+            - listitem [ref=f8e251]:
+              - link "Central de Ajuda" [ref=f8e252] [cursor=pointer]:
+                - /url: /ajuda
+            - listitem [ref=f8e253]:
+              - link "Ouvidoria" [ref=f8e254] [cursor=pointer]:
+                - /url: /agencia/ouvidoria
+        - generic [ref=f8e255]:
+          - heading "Mídias Sociais" [level=3] [ref=f8e256]
+          - list [ref=f8e258]:
+            - listitem [ref=f8e259]:
+              - link " Facebook" [ref=f8e260] [cursor=pointer]:
+                - /url: https://www.facebook.com/CPFLEnergia/
+            - listitem [ref=f8e261]:
+              - link " Linkedin" [ref=f8e262] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/cpfl
+            - listitem [ref=f8e263]:
+              - link " YouTube" [ref=f8e264] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCmZkeEtvbgw8a34ig7kRndw
+        - list [ref=f8e267]:
+          - listitem [ref=f8e268]:
+            - link "Aviso de Privacidade" [ref=f8e269] [cursor=pointer]:
+              - /url: https://www.grupocpfl.com.br/institucional/aviso-de-privacidade
+          - listitem [ref=f8e270]:
+            - link "Termos de Uso" [ref=f8e271] [cursor=pointer]:
+              - /url: https://www.grupocpfl.com.br/termo-de-uso
+  - generic [ref=f8e273] [cursor=pointer]:
+    - img "Conteúdo acessível em Libras usando o VLibras Widget com opções dos Avatares Ícaro, Hosana ou Guga." [ref=f8e274]
+    - img "Conteúdo acessível em Libras usando o VLibras Widget com opções dos Avatares Ícaro, Hosana ou Guga." [ref=f8e275]
+  - button "Olá, tem alguma pergunta? Vamos conversar." [ref=f8e276] [cursor=pointer]
+  - generic:
+    - dialog "Privacidade" [ref=f8e283]:
+      - generic [ref=f8e285]:
+        - generic [ref=f8e288]:
+          - text: Este site coleta cookies para melhorar a navegação, medir o desempenho do site e para lhe proporcionar publicidade personalizada. Você pode obter mais informações sobres os cookies coletados acessando nosso
+          - link "Aviso de Privacidade" [ref=f8e289] [cursor=pointer]:
+            - /url: https://www.grupocpfl.com.br/institucional/aviso-de-privacidade
+          - text: (Item 10). Informamos que determinados cookies que armazenam dados pessoais precisam de seu consentimento, e como sua privacidade é importante para nós disponibilizamos as informações que entendemos relevante a fim de que possa decidir pela coleta ou não destes.
+        - generic [ref=f8e291]:
+          - button "Quero personalizar ou retirar meu consentimento, Abre a caixa de diálogo do centro de preferências" [ref=f8e292] [cursor=pointer]: Quero personalizar ou retirar meu consentimento
+          - button "Rejeitar todos" [ref=f8e293] [cursor=pointer]
+          - button "Aceitar todos os cookies" [ref=f8e294] [cursor=pointer]
+    - text: Quero personalizar ou retirar meu consentimento

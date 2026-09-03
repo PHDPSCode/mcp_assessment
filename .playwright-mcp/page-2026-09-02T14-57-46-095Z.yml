@@ -1,0 +1,267 @@
+- generic [active] [ref=f4e1]:
+  - link "Pular para o conteúdo principal" [ref=f4e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f4e3]:
+    - text:   
+    - banner [ref=f4e4]:
+      - generic [ref=f4e5]:
+        - text:   
+        - article [ref=f4e8]:
+          - link [ref=f4e9] [cursor=pointer]:
+            - /url: /
+            - img "CPFL Energia" [ref=f4e10]
+        - generic [ref=f4e14]:
+          - textbox "Digite o que você está procurando..." [ref=f4e16]
+          - generic [ref=f4e17] [cursor=pointer]: Buscar
+          - generic [ref=f4e18]:
+            - text: 
+            - button "Buscar" [ref=f4e19] [cursor=pointer]
+        - generic [ref=f4e20]:
+          - button "" [ref=f4e22] [cursor=pointer]
+          - button "A-" [ref=f4e24] [cursor=pointer]
+          - button "A" [ref=f4e26] [cursor=pointer]
+          - button "A+" [ref=f4e28] [cursor=pointer]
+        - generic [ref=f4e32] [cursor=pointer]:
+          - generic [ref=f4e33]: 
+          - link "Entre com seu login ou faça seu cadastro" [ref=f4e38]:
+            - /url: /login
+        - text: 
+      - generic [ref=f4e39]:
+        - text: 
+        - navigation [ref=f4e42]:
+          - heading "Menu principal Home" [level=2] [ref=f4e43]
+          - list [ref=f4e44]:
+            - listitem [ref=f4e45]:
+              - link "Grupo CPFL" [ref=f4e46] [cursor=pointer]:
+                - /url: https://www.grupocpfl.com.br/
+            - listitem [ref=f4e47]:
+              - link "CPFL Empresas" [ref=f4e48] [cursor=pointer]:
+                - /url: /integrador/servicos/selecao-perfil-empresa
+            - listitem [ref=f4e49]:
+              - link "Parceiros" [ref=f4e50] [cursor=pointer]:
+                - /url: /credenciado
+            - listitem [ref=f4e51]:
+              - link "Informações Úteis" [ref=f4e52] [cursor=pointer]:
+                - /url: /informacoes-uteis
+            - listitem [ref=f4e53]:
+              - link "Serviços Online" [ref=f4e54] [cursor=pointer]:
+                - /url: https://test2.cpfl.com.br/integrador/servicos/home
+            - listitem [ref=f4e55]:
+              - link "Fale Conosco" [ref=f4e56] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/localizacao
+            - listitem [ref=f4e57]:
+              - link "Alterar Cidade" [ref=f4e58] [cursor=pointer]:
+                - /url: /localizacao
+    - generic [ref=f4e66]:
+      - generic [ref=f4e70]:
+        - heading "Ligação nova" [level=1] [ref=f4e71]
+        - paragraph [ref=f4e72]: "É bom ter você como nosso cliente! Confira abaixo como prosseguir de acordo com sua necessidade:"
+      - generic [ref=f4e74]:
+        - generic [ref=f4e75]:
+          - heading "Serviços para você" [level=5] [ref=f4e77]
+          - generic [ref=f4e79]:
+            - generic [ref=f4e80]:
+              - heading "Ligar energia" [level=5] [ref=f4e81]
+              - generic [ref=f4e82]: Para imóveis recém-construídos que ainda não tiveram ligação de energia.
+              - generic [ref=f4e83] [cursor=pointer]: Pedir ligação
+            - generic [ref=f4e84]:
+              - heading "Religar energia" [level=5] [ref=f4e85]
+              - generic [ref=f4e86]: Para imóveis com medidor instalado, mas com a energia desligada ou inativa.
+              - link "Pedir religação" [ref=f4e87] [cursor=pointer]:
+                - /url: /integrador/servicos/religar-energia
+            - generic [ref=f4e88]:
+              - heading "Trocar nome na conta" [level=5] [ref=f4e89]
+              - generic [ref=f4e90]: Mudar a conta de energia para o seu nome em imóveis comprados ou alugados.
+              - link "Pedir troca" [ref=f4e91] [cursor=pointer]:
+                - /url: /troca-nome-fatura
+            - generic [ref=f4e92]:
+              - heading "Desligar energia" [level=5] [ref=f4e93]
+              - generic [ref=f4e94]: Para quem está se mudando e precisa encerrar a energia que está no seu nome.
+              - link "Pedir desligamento" [ref=f4e95] [cursor=pointer]:
+                - /url: /integrador/servicos/desligar-energia
+        - generic [ref=f4e96]:
+          - heading "Guia de ligação nova" [level=5] [ref=f4e98]
+          - paragraph [ref=f4e99]: "Separamos algumas dicas importantes, para te ajudar a pedir sua nova ligação:"
+          - generic [ref=f4e101]:
+            - generic [ref=f4e102]:
+              - heading "O que é padrão de entrada?" [level=4] [ref=f4e104]
+              - generic [ref=f4e105]: Entenda o que é, e qual escolher antes de para pedir sua ligação nova.
+              - button [ref=f4e106] [cursor=pointer]
+            - generic [ref=f4e108]:
+              - heading "Prazos e recomendações" [level=4] [ref=f4e110]
+              - generic [ref=f4e111]: Confira algumas outras observações que podem ser relevantes antes de pedir.
+              - button [ref=f4e112] [cursor=pointer]
+            - generic [ref=f4e114]:
+              - heading "Documentos necessários" [level=4] [ref=f4e116]
+              - generic [ref=f4e117]: Saiba quais documentos serão necessários para pedir uma ligação nova.
+              - button [ref=f4e118] [cursor=pointer]
+        - generic [ref=f4e120]:
+          - heading "Outras soluções" [level=5] [ref=f4e122]
+          - generic [ref=f4e124]:
+            - generic [ref=f4e125]:
+              - heading "Simulador de Carga" [level=5] [ref=f4e126]
+              - generic [ref=f4e127]: Informe seus equipamentos para definir o padrão de entrada de energia ideal.
+              - generic [ref=f4e128] [cursor=pointer]: Simular
+            - generic [ref=f4e129]:
+              - heading "Orçamento estimado" [level=5] [ref=f4e130]
+              - generic [ref=f4e131]: Verifique se há necessidade de obras ou custos para sua nova ligação de energia
+              - generic [ref=f4e132] [cursor=pointer]: Fazer orçamento
+            - generic [ref=f4e133]:
+              - heading "Ligações coletivas" [level=5] [ref=f4e134]
+              - generic [ref=f4e135]: Se você é projetista e quer pedir ligações para condomínios ou edifícios.
+              - link "Sou projetista" [ref=f4e136] [cursor=pointer]:
+                - /url: /projetos-particulares
+            - generic [ref=f4e137]:
+              - heading "Extensão de rede" [level=5] [ref=f4e138]
+              - generic [ref=f4e139]: Peça ligação de energia para locais sem rede elétrica ou postes próximos.
+              - generic [ref=f4e140] [cursor=pointer]: Pedir com extensão
+            - generic [ref=f4e141]:
+              - heading "Micro e minigeração" [level=5] [ref=f4e142]
+              - generic [ref=f4e143]: Se você pretende gerar a sua própria energia no seu imóvel, como a solar.
+              - link "Quero gerar" [ref=f4e144] [cursor=pointer]:
+                - /url: /micro-minigeracao
+        - generic [ref=f4e145]:
+          - link "Baixar guia de ligação nova" [ref=f4e146] [cursor=pointer]:
+            - /url: /sites/cpfl/files/ligacao-nova/AF_THC_CPFL_GUIA_LIGACAO_NOVA_0212.pdf
+          - link "Baixar norma completa" [ref=f4e147] [cursor=pointer]:
+            - /url: /sites/cpfl/files/ligacao-nova/GED-13.pdf
+        - generic [ref=f4e148]:
+          - heading "Etapas da ligação nova" [level=5] [ref=f4e149]
+          - generic [ref=f4e150]:
+            - generic [ref=f4e151]:
+              - strong [ref=f4e152]: "1"
+              - generic [ref=f4e153]: Escolha o padrão de entrada de acordo com seu perfil de consumo.
+            - generic [ref=f4e154]:
+              - strong [ref=f4e155]: "2"
+              - generic [ref=f4e156]: Compre o seu padrão de entrada e os componentes que fazem parte dele.
+            - generic [ref=f4e157]:
+              - strong [ref=f4e158]: "3"
+              - generic [ref=f4e159]: Instale o padrão de entrada.
+            - generic [ref=f4e160]:
+              - strong [ref=f4e161]: "4"
+              - generic [ref=f4e162]: Solicite a nova ligação, através dos nossos canais digitais.
+            - generic [ref=f4e163]:
+              - strong [ref=f4e164]: "5"
+              - generic [ref=f4e165]: A CPFL validará seus documentos.
+            - generic [ref=f4e166]:
+              - strong [ref=f4e167]: "6"
+              - generic [ref=f4e168]: Se estiver tudo certo, a CPFL realizará a vistoria e ligação é concluída!
+    - contentinfo [ref=f4e169]:
+      - generic [ref=f4e172]:
+        - article [ref=f4e175]:
+          - link [ref=f4e176] [cursor=pointer]:
+            - /url: /
+            - img "Logo CPFL Empresas" [ref=f4e177]
+        - generic [ref=f4e178]:
+          - heading "Grupo CPFL" [level=3] [ref=f4e179]
+          - navigation [ref=f4e182]:
+            - heading "Rodape Institucional" [level=2] [ref=f4e183]
+            - list [ref=f4e184]:
+              - listitem [ref=f4e185]:
+                - link "Fornecedores" [ref=f4e186] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/fornecedores
+              - listitem [ref=f4e187]:
+                - link "Nossa Gente" [ref=f4e188] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/trabalhe-conosco
+              - listitem [ref=f4e189]:
+                - link "Quem Somos" [ref=f4e190] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/quem-somos
+              - listitem [ref=f4e191]:
+                - link "Relatório Anual" [ref=f4e192] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/sustentabilidade/relatorio-anual
+              - listitem [ref=f4e193]:
+                - link "State Grid" [ref=f4e194] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/state-grid
+              - listitem [ref=f4e195]:
+                - link "Ética CPFL" [ref=f4e196] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/institucional/codigo-de-conduta-etica
+              - listitem [ref=f4e197]:
+                - link "Imprensa" [ref=f4e198] [cursor=pointer]:
+                  - /url: https://www.grupocpfl.com.br/imprensa
+              - listitem [ref=f4e199]:
+                - link "Documentos para Download" [ref=f4e200] [cursor=pointer]:
+                  - /url: /empresas/institucional/emissao-documento
+        - generic [ref=f4e201]:
+          - heading "Serviços" [level=3] [ref=f4e202]
+          - navigation [ref=f4e205]:
+            - heading "Rodape Serviços - Distribuidoras" [level=2] [ref=f4e206]
+            - list [ref=f4e207]:
+              - listitem [ref=f4e208]:
+                - link "Débitos e segunda via" [ref=f4e209] [cursor=pointer]:
+                  - /url: https://www.cpfl.com.br/segunda-via-de-conta
+              - listitem [ref=f4e210]:
+                - link "Falta de Energia" [ref=f4e211] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/falta-energia@usuario-deslogado@busca-endereco
+              - listitem [ref=f4e212]:
+                - link "Religação" [ref=f4e213] [cursor=pointer]:
+                  - /url: /integrador/servicos/religar-energia
+              - listitem [ref=f4e214]:
+                - link "Ligação Nova" [ref=f4e215] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/ligacao-nova
+              - listitem [ref=f4e216]:
+                - link "Atualizar Cadastro" [ref=f4e217] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/meus-dados
+              - listitem [ref=f4e218]:
+                - link "Trocar o Nome da Conta" [ref=f4e219] [cursor=pointer]:
+                  - /url: /integrador/servicos/trocar-o-nome-na-conta
+              - listitem [ref=f4e220]:
+                - link "Ver todos os serviços" [ref=f4e221] [cursor=pointer]:
+                  - /url: https://test2.cpfl.com.br/integrador/servicos/home
+        - generic [ref=f4e222]:
+          - heading "Parceiros" [level=3] [ref=f4e223]
+          - list [ref=f4e225]:
+            - listitem [ref=f4e226]:
+              - link "Grandes Empresas" [ref=f4e227] [cursor=pointer]:
+                - /url: https://www.cpfl.com.br/empresas
+            - listitem [ref=f4e228]:
+              - link "Credenciados" [ref=f4e229] [cursor=pointer]:
+                - /url: https://test2.cpfl.com.br/integrador/servicos/credenciados
+            - listitem [ref=f4e230]:
+              - link "Projetos Particulares" [ref=f4e231] [cursor=pointer]:
+                - /url: /projetos-particulares
+        - generic [ref=f4e232]:
+          - heading "Fale conosco" [level=3] [ref=f4e233]
+          - list [ref=f4e235]:
+            - listitem [ref=f4e236]:
+              - link "Informações Úteis" [ref=f4e237] [cursor=pointer]:
+                - /url: /informacoes-uteis
+            - listitem [ref=f4e238]:
+              - link "Central de Ajuda" [ref=f4e239] [cursor=pointer]:
+                - /url: /ajuda
+            - listitem [ref=f4e240]:
+              - link "Ouvidoria" [ref=f4e241] [cursor=pointer]:
+                - /url: /agencia/ouvidoria
+        - generic [ref=f4e242]:
+          - heading "Mídias Sociais" [level=3] [ref=f4e243]
+          - list [ref=f4e245]:
+            - listitem [ref=f4e246]:
+              - link " Facebook" [ref=f4e247] [cursor=pointer]:
+                - /url: https://www.facebook.com/CPFLEnergia/
+            - listitem [ref=f4e248]:
+              - link " Linkedin" [ref=f4e249] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/cpfl
+            - listitem [ref=f4e250]:
+              - link " YouTube" [ref=f4e251] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCmZkeEtvbgw8a34ig7kRndw
+        - list [ref=f4e254]:
+          - listitem [ref=f4e255]:
+            - link "Aviso de Privacidade" [ref=f4e256] [cursor=pointer]:
+              - /url: https://www.grupocpfl.com.br/institucional/aviso-de-privacidade
+          - listitem [ref=f4e257]:
+            - link "Termos de Uso" [ref=f4e258] [cursor=pointer]:
+              - /url: https://www.grupocpfl.com.br/termo-de-uso
+  - button "Conteúdo acessível em Libras usando o VLibras Widget com opções dos Avatares Ícaro, Hosana ou Guga." [ref=f4e261] [cursor=pointer]
+  - button "Olá, tem alguma pergunta? Vamos conversar." [ref=f4e263] [cursor=pointer]
+  - generic:
+    - dialog "Privacidade" [ref=f4e270]:
+      - generic [ref=f4e272]:
+        - generic [ref=f4e275]:
+          - text: Este site coleta cookies para melhorar a navegação, medir o desempenho do site e para lhe proporcionar publicidade personalizada. Você pode obter mais informações sobres os cookies coletados acessando nosso
+          - link "Aviso de Privacidade" [ref=f4e276] [cursor=pointer]:
+            - /url: https://www.grupocpfl.com.br/institucional/aviso-de-privacidade
+          - text: (Item 10). Informamos que determinados cookies que armazenam dados pessoais precisam de seu consentimento, e como sua privacidade é importante para nós disponibilizamos as informações que entendemos relevante a fim de que possa decidir pela coleta ou não destes.
+        - generic [ref=f4e278]:
+          - button "Quero personalizar ou retirar meu consentimento, Abre a caixa de diálogo do centro de preferências" [ref=f4e279] [cursor=pointer]: Quero personalizar ou retirar meu consentimento
+          - button "Rejeitar todos" [ref=f4e280] [cursor=pointer]
+          - button "Aceitar todos os cookies" [ref=f4e281] [cursor=pointer]
+    - text: Quero personalizar ou retirar meu consentimento

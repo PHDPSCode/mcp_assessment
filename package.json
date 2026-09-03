@@ -6,7 +6,9 @@
     "test": "playwright test",
     "test:headed": "playwright test --headed",
     "test:ui": "playwright test --ui",
-    "report": "playwright show-report"
+    "report": "playwright show-report",
+    "gerar:pessoas": "node --env-file=.env scripts/gerar-pessoas.js",
+    "test:pessoa-api": "node --env-file=.env node_modules/@playwright/test/cli.js test tests/teste-com-pessoa-api.spec.ts"
   },
   "devDependencies": {
     "@playwright/test": "^1.48.0"
